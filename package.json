@@ -1,0 +1,11 @@
+{
+  "name": "receitas-landing-server",
+  "version": "1.0.0",
+  "description": "Servidor backend para o site Receitas Saudáveis",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
